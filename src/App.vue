@@ -19,7 +19,7 @@
       
       <div class="hero-content">
         <h1 class="hero-title" data-aos="fade-down">
-          <span class="gradient-text">Автозапчасти</span> для вашего автомобиля 
+          <span class="gradient-text">Автозапчасти для вашего автомобиля </span>
         </h1>
         <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
           Оригинальные запчасти с доставкой по всему Казахстану
@@ -337,6 +337,7 @@ body {
   background: #0f172a;
   color: #f8fafc;
   line-height: 1.6;
+  margin: 0px;
 }
 
 #app {
@@ -1264,4 +1265,11 @@ body {
     font-size: 2.5rem;
   }
 }
+
+
+
+
+
+
+
 </style>
